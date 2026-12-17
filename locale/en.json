@@ -1,0 +1,6 @@
+{
+  "meta": {
+    "title": "Aliyun image generation",
+    "description": "Adds the generate_image tool so the agent automatically calls Alibaba Cloud Model Studio (DashScope) when it needs to create an image. Uses the DASHSCOPE_API_KEY credential, saves PNG files to generated_images/ in the session workspace, and returns them as inline images. Text-to-image only."
+  }
+}

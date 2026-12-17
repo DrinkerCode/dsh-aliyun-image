@@ -1,0 +1,6 @@
+{
+  "meta": {
+    "title": "阿里云图片生成",
+    "description": "添加 generate_image 工具，让智能体在需要生成图片时自动调用阿里云百炼（DashScope）的 Qwen-Image 模型。使用 DASHSCOPE_API_KEY 凭据，图片保存到当前会话工作区的 generated_images/ 目录并以图片形式返回。仅支持文生图。"
+  }
+}

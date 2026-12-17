@@ -1,0 +1,8 @@
+- insert:
+    - id: aliyun-image-generation
+      name: '@local/dsh-aliyun-image'
+      config:
+        apiKeyRef: DASHSCOPE_API_KEY
+        model: qwen-image-3.0-pro
+        baseURL: https://dashscope.aliyuncs.com
+        outputDir: generated_images

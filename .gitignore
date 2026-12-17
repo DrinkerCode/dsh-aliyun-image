@@ -1,0 +1,14 @@
+node_modules/
+.venv/
+venv/
+__pycache__/
+dist/
+build/
+target/
+.idea/
+.vscode/
+.env
+*.log
+*.db
+*.sqlite3
+.DS_Store

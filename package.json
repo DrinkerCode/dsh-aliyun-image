@@ -1,0 +1,27 @@
+{
+  "name": "@local/dsh-aliyun-image",
+  "version": "1.0.0",
+  "private": true,
+  "description": "Registers generate_image so DeepSeek Harness can create images with Alibaba Cloud Model Studio (DashScope).",
+  "type": "module",
+  "exports": {
+    ".": "./index.js",
+    "./locale/*.json": "./locale/*.json",
+    "./icon": "./icon.svg"
+  },
+  "files": [
+    "index.js",
+    "cordis.patch.yml",
+    "README.md",
+    "locale/*.json",
+    "icon.svg"
+  ],
+  "engines": {
+    "dsh": "^0.3.0-rc.2"
+  },
+  "dsh": {
+    "bundle": {
+      "patch": "./cordis.patch.yml"
+    }
+  }
+}
